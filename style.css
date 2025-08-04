@@ -1,0 +1,92 @@
+/* --- General Body Styles --- */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* --- Calculator Container --- */
+.calculator {
+    width: 320px;
+    background-color: #2c3e50; /* Dark blue-grey background */
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+/* --- Display Screen --- */
+#display {
+    width: 100%;
+    height: 70px;
+    background-color: #ecf0f1; /* Light grey display */
+    border: none;
+    border-radius: 10px;
+    text-align: right;
+    padding: 20px;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+/* --- Button Grid Container (KEY REQUIREMENT) --- */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* --- General Button Styling --- */
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background-color: #34495e; /* Darker blue-grey */
+    color: #ecf0f1;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+    background-color: #4a6278;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* --- Specific Button Styles --- */
+.operator-btn {
+    background-color: #f39c12; /* Orange for operators */
+    color: white;
+}
+.operator-btn:hover {
+    background-color: #e67e22;
+}
+
+.clear-btn {
+    background-color: #e74c3c; /* Red for clear */
+    color: white;
+    grid-column: span 1; /* Spans 1 column */
+}
+.clear-btn:hover {
+    background-color: #c0392b;
+}
+
+.equals-btn {
+    background-color: #2ecc71; /* Green for equals */
+    color: white;
+    grid-row: span 2; /* Spans two rows to fill the space */
+}
+.equals-btn:hover {
+    background-color: #27ae60;
+}
+
+.zero-btn {
+    grid-column: span 2; /* Makes the zero button wider */
+}
